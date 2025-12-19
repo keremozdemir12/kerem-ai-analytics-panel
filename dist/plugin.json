@@ -1,0 +1,19 @@
+{
+  "type": "panel",
+  "name": "AI Analytics Panel",
+  "id": "keremozdemir-aianalytics-panel",
+  "info": {
+    "keywords": ["panel", "ai", "analytics", "tensorflow", "trend"],
+    "description": "AI-powered analytics panel with trend prediction using TensorFlow.js",
+    "author": {
+      "name": "Kerem Özdemir",
+      "url": "https://github.com/keremozdemir"
+    },
+    "version": "1.0.0",
+    "updated": "2024-12-19"
+  },
+  "dependencies": {
+    "grafanaDependency": ">=9.0.0",
+    "plugins": []
+  }
+}
